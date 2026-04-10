@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Exports (contain real data)
+exports/
+data/
+
+# Environment / secrets
+.env
+.env.*
+config.local.py
+secrets.py
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+__MACOSX/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+uvicorn.log
+
+# Node (if you ever add a build step)
+node_modules/
+npm-debug.log*
